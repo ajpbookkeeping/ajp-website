@@ -135,6 +135,12 @@ header.site.condensed .tagline{opacity:0;transform:translateY(-4px)}
   .ledger .row::after{display:none}
 }
 @media (max-width:560px){
+  nav.site{gap:16px}
+  nav.site a{font-size:15px}
   .row{flex-direction:column;gap:4px}
   .row .fig{font-size:18px}
+}
+@media (max-width:380px){
+  nav.site{gap:11px}
+  nav.site a{font-size:14px}
 }
